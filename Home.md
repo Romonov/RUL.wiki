@@ -19,8 +19,8 @@ Logger.Debug(string); // 记录调试日志
 ```
 ### 读写INI：
 ```C#
-INI.Read();
-INI.Read();
-INI.Write();
-INI.Write();
+INI.Read(string filePath, string fileName, string section, string key);
+INI.Read(string filePath, string section, string key, string value);
+INI.Write(string filePath, string fileName, string section, string key, string value);
+INI.Write(string filePath, string section, string key, string value);
 ```
